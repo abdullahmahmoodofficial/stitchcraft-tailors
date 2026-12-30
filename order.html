@@ -1,0 +1,184 @@
+<!doctype html>
+<!--
+  StitchCraft Tailors — Website #44 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Place an Order — StitchCraft Tailors, Lahore | #44</title>
+<meta name="description" content="Order your outfit at StitchCraft Tailors, Gulberg III, Lahore — pick an outfit and fabric, see the price live, and confirm on WhatsApp." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="notice-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Wedding Season Offer</b> — 10% off sherwani &amp; bridal orders at StitchCraft.</span>
+    <span>Book now: <a href="tel:+923004567890">0300 456 7890</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="StitchCraft Tailors home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 7.7 20 20M8.1 16.3 20 4"/></svg>
+      </span>
+      <span><b>StitchCraft</b><small>TAILORS &amp; DRESS DESIGNERS</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index" >Home</a>
+      <a href="portfolio.html" data-page="portfolio" >Portfolio</a>
+      <a href="measurements.html" data-page="measurements" >Measurements</a>
+      <a href="order.html" data-page="order" class="active">Order</a>
+      <a href="about.html" data-page="about" >About</a>
+      <a href="contact.html" data-page="contact" >Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #44</span>
+    <a class="btn btn-primary" href="order.html">Place an Order</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+<main id="top">
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="chip">Online Order</span>
+    <h1>Order in under two minutes</h1>
+    <p class="lead">Pick your outfit, choose your fabric, add extras — and watch the price update live. You get an order reference instantly and a WhatsApp confirmation in one tap.</p>
+  </div>
+</div>
+
+<section class="block" style="padding-top:34px">
+  <div class="wrap">
+    <div class="steps">
+      <div class="step"><b>1</b><div><strong>Pick outfit &amp; fabric</strong><small>Choose your outfit and fabric — or bring your own fabric.</small></div></div>
+      <div class="step"><b>2</b><div><strong>See the price live</strong><small>Add embroidery or express delivery and watch the total update.</small></div></div>
+      <div class="step"><b>3</b><div><strong>Confirm on WhatsApp</strong><small>Submit the form, get your SC reference, and confirm in one tap.</small></div></div>
+    </div>
+
+    <div class="book-grid">
+      <div class="panel">
+        <h3>Your order</h3>
+        <p class="sub">All fields are required. No payment is taken online — you pay at the studio or on delivery.</p>
+        <form id="bookForm" novalidate>
+          <label class="fl">Choose your outfit</label>
+          <div class="pet-pick" id="svcPick" style="margin-bottom:18px">
+<button type="button" data-svc="Sherwani" data-fee="25000" class="active">Sherwani · Rs. 25,000</button>
+            <button type="button" data-svc="Bridal Lehenga" data-fee="45000">Bridal Lehenga · Rs. 45,000</button>
+            <button type="button" data-svc="3-Piece Suit" data-fee="18000">3-Piece Suit · Rs. 18,000</button>
+            <button type="button" data-svc="Pant Coat" data-fee="22000">Pant Coat · Rs. 22,000</button>
+            <button type="button" data-svc="Kurta Shalwar" data-fee="6500">Kurta Shalwar · Rs. 6,500</button>
+            <button type="button" data-svc="Waistcoat" data-fee="8000">Waistcoat · Rs. 8,000</button>
+            <button type="button" data-svc="Ladies Salwar Kameez" data-fee="7500">Ladies Salwar Kameez · Rs. 7,500</button>
+            <button type="button" data-svc="Formal Shirt" data-fee="4500">Formal Shirt · Rs. 4,500</button>
+            <button type="button" data-svc="Alterations" data-fee="800">Alterations · from Rs. 800</button>
+          </div>
+
+          <label class="fl">Choose your fabric</label>
+          <div class="pet-pick" id="styPick" style="margin-bottom:18px">
+            <button type="button" data-sty="Cotton (included)" class="active">Cotton (included)</button>
+            <button type="button" data-sty="Wash &amp; Wear (+ Rs. 1,500)">Wash &amp; Wear (+ Rs. 1,500)</button>
+            <button type="button" data-sty="Wool (+ Rs. 8,000)">Wool (+ Rs. 8,000)</button>
+            <button type="button" data-sty="Silk (+ Rs. 12,000)">Silk (+ Rs. 12,000)</button>
+            <button type="button" data-sty="My own fabric">My own fabric</button>
+          </div>
+
+          <label class="fl">Add a little extra (optional)</label>
+          <div class="pet-pick" id="addonPick" style="margin-bottom:18px">
+            <button type="button" data-addon="embroidery">Hand Embroidery + Rs. 5,000</button>
+            <button type="button" data-addon="express">Express 3-Day Delivery + Rs. 3,000</button>
+            <button type="button" data-addon="pickup">Home Pickup &amp; Delivery + Rs. 500</button>
+          </div>
+
+          <div class="f-grid">
+            <div>
+              <label class="fl" for="bookDate">Preferred fitting date</label>
+              <input type="date" id="bookDate" />
+            </div>
+            <div>
+              <label class="fl" for="bookTime">Preferred time</label>
+              <select id="bookTime">
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>2:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+              </select>
+            </div>
+            <div>
+              <label class="fl" for="clientName">Your name</label>
+              <input type="text" id="clientName" placeholder="e.g. Ali Hamza" autocomplete="name" />
+            </div>
+            <div>
+              <label class="fl" for="phone">Mobile number</label>
+              <input type="tel" id="phone" placeholder="e.g. 0300 123 4567" autocomplete="tel" />
+            </div>
+            <div class="full">
+              <label class="fl" for="notes">Measurements or notes (optional)</label>
+              <textarea id="notes" rows="2" placeholder="Paste your measurements from the Measurements page, or tell us your occasion and deadline…"></textarea>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Confirm Order →</button>
+          <div class="success" id="successBox" role="status"></div>
+          <p id="waWrap" hidden style="text-align:center;margin-top:14px">
+            <a class="btn btn-ghost" id="waLink" href="#" target="_blank" rel="noopener">💬 Confirm on WhatsApp</a>
+          </p>
+          <p style="text-align:center;margin-top:14px"><a href="measurements.html">Need to measure first? → How to Measure</a></p>
+        </form>
+      </div>
+
+      <div class="summary">
+        <h3>Your order summary</h3>
+        <div class="sum-row"><span>Outfit</span><b id="sumSvc">Sherwani</b></div>
+        <div class="sum-row"><span>Fabric</span><b id="sumSty">Cotton (included)</b></div>
+        <div class="sum-row"><span>Date &amp; time</span><b id="sumWhen">Select a date</b></div>
+        <div class="sum-row"><span>Outfit price</span><b id="sumFee">Rs. 25,000</b></div>
+        <div class="sum-row"><span>Extras</span><b id="sumAddons">None</b></div>
+        <div class="sum-total"><span>Total to pay</span><b id="sumTotal">Rs. 25,000</b></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:14px 0 0">Wedding orders (sherwani &amp; bridal) need a 50% advance to confirm your slot — we will call you to arrange it. Standard delivery in 7 days, express in 3 days.</p>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Need to change or cancel? Call <a href="tel:+923004567890" style="font-weight:800">0300 456 7890</a> at least 24 hours before your fitting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>StitchCraft Tailors</h4>
+        <p>Perfect-fitting sherwanis, bridal wear, suits and kurtas in Lahore — measured, stitched and delivered on time.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Studio Reception:</b><br /><a href="tel:+923004567890" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 456 7890</a></p>
+      </div>
+      <div><h4>Services</h4>
+        <a href="portfolio.html">Sherwani</a><a href="portfolio.html">Bridal Lehenga</a><a href="portfolio.html">3-Piece Suit</a><a href="portfolio.html">Kurta Shalwar</a><a href="portfolio.html">Alterations</a>
+      </div>
+      <div><h4>Studio</h4>
+        <a href="portfolio.html">Our Portfolio</a><a href="measurements.html">How to Measure</a><a href="order.html">Place an Order</a><a href="about.html">Packages &amp; FAQs</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923004567890">0300 456 7890</a><a href="mailto:hello@stitchcraft.pk">hello@stitchcraft.pk</a><a href="contact.html">1st Floor, Plaza 8, Main Boulevard, Gulberg III, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 StitchCraft Tailors. All rights reserved.</span>
+      <span>Website #44 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
